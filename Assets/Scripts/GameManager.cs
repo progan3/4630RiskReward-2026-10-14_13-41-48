@@ -3,34 +3,42 @@ using TMPro;
 
 public class GameManager : MonoBehaviour
 {
-    public int targetScore = 3;
-    public int startingAttempts = 3;
+    public static GameManager Instance { get; private set; }
 
-    public TMP_Text deliveriesText;
-    public TMP_Text attemptsText;
+    public int targetScore = 10;
+    public int startingLives = 3;
+
+    public TMP_Text scoreText;
+    public TMP_Text livesText;
     public TMP_Text statusText;
 
     private int currentScore = 0;
-    private int currentAttempts;
+    private int currentLives;
 
     public bool isPlaying = true;
 
+    void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+        Instance = this;
+    }
+
     void Start()
     {
-        currentAttempts = startingAttempts;
-
+        currentLives = startingLives;
         UpdateUI();
-
         statusText.text = "";
     }
 
-    public void AddScore()
+    public void AddScore(int amount)
     {
-        if (!isPlaying)
-            return;
+        if (!isPlaying) return;
 
-        currentScore++;
-
+        currentScore += amount;
         UpdateUI();
 
         if (currentScore >= targetScore)
@@ -39,16 +47,14 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    public void LoseAttempt()
+    public void LoseLife()
     {
-        if (!isPlaying)
-            return;
+        if (!isPlaying) return;
 
-        currentAttempts--;
-
+        currentLives--;
         UpdateUI();
 
-        if (currentAttempts <= 0)
+        if (currentLives <= 0)
         {
             LoseGame();
         }
@@ -56,30 +62,19 @@ public class GameManager : MonoBehaviour
 
     void UpdateUI()
     {
-        deliveriesText.text =
-            "Deliveries: " +
-            currentScore +
-            " / " +
-            targetScore;
-
-        attemptsText.text =
-             "Attempts: " +
-             currentAttempts;
+        scoreText.text = "Score: " + currentScore + " / " + targetScore;
+        livesText.text = "Lives: " + currentLives;
     }
 
     void WinGame()
     {
         isPlaying = false;
-
-        statusText.text =
-             "YOU WIN!";
+        statusText.text = "YOU WIN!";
     }
 
     void LoseGame()
     {
         isPlaying = false;
-
-        statusText.text =
-             "GAME OVER";
+        statusText.text = "GAME OVER";
     }
 }
