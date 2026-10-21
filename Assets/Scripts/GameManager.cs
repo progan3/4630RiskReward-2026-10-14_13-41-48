@@ -42,9 +42,7 @@ public class GameManager : MonoBehaviour
         UpdateUI();
 
         if (currentScore >= targetScore)
-        {
             WinGame();
-        }
     }
 
     public void LoseLife()
@@ -55,9 +53,7 @@ public class GameManager : MonoBehaviour
         UpdateUI();
 
         if (currentLives <= 0)
-        {
             LoseGame();
-        }
     }
 
     void UpdateUI()
@@ -70,11 +66,32 @@ public class GameManager : MonoBehaviour
     {
         isPlaying = false;
         statusText.text = "YOU WIN!";
+        StopPlayer();
     }
 
     void LoseGame()
     {
         isPlaying = false;
         statusText.text = "GAME OVER";
+        StopPlayer();
+    }
+
+    void StopPlayer()
+    {
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+        if (player == null) return;
+
+        foreach (MonoBehaviour script in player.GetComponents<MonoBehaviour>())
+        {
+            script.enabled = false;
+        }
+
+        Rigidbody rb = player.GetComponent<Rigidbody>();
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector3.zero;
+            rb.angularVelocity = Vector3.zero;
+            rb.isKinematic = true;
+        }
     }
 }

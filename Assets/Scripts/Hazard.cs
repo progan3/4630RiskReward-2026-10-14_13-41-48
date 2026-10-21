@@ -3,28 +3,34 @@ using UnityEngine;
 public class Hazard : MonoBehaviour
 {
     [SerializeField] private Transform respawnPoint;
+    [SerializeField] private float hitCooldown = 0.5f;
+
+    private static float lastHitTime = -999f;
 
     void OnCollisionEnter(Collision collision)
     {
         if (collision.gameObject.CompareTag("Player"))
-        {
             Respawn(collision.gameObject);
-        }
     }
 
     void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player"))
-        {
             Respawn(other.gameObject);
-        }
     }
 
     public void Respawn(GameObject player)
     {
-        if (!GameManager.Instance.isPlaying) return;
+        if (Time.time - lastHitTime < hitCooldown) return;
+        if (GameManager.Instance != null && !GameManager.Instance.isPlaying) return;
 
-        GameManager.Instance.LoseLife();
+        if (respawnPoint == null)
+        {
+            Debug.LogError("Hazard: respawnPoint is not assigned on " + name);
+            return;
+        }
+
+        lastHitTime = Time.time;
 
         Rigidbody rb = player.GetComponent<Rigidbody>();
 
@@ -34,9 +40,9 @@ public class Hazard : MonoBehaviour
             rb.angularVelocity = Vector3.zero;
             rb.position = respawnPoint.position;
         }
-        else
-        {
-            player.transform.position = respawnPoint.position;
-        }
+        player.transform.position = respawnPoint.position;
+
+        if (GameManager.Instance != null)
+            GameManager.Instance.LoseLife();
     }
 }
