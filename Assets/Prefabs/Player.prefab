@@ -45,7 +45,6 @@ GameObject:
   - component: {fileID: 4366002926639368377}
   - component: {fileID: 4492638022115756910}
   - component: {fileID: 7010209520342248186}
-  - component: {fileID: 3698377780754345728}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -189,21 +188,3 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   moveSpeed: 5
---- !u!114 &3698377780754345728
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8664541948971522593}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e64ac04573d8ec4b801d76bda0928ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerJump3D
-  jumpForce: 5.5
-  groundCheck: {fileID: 1289150732251230609}
-  groundCheckRadius: 0.2
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 4294967295
