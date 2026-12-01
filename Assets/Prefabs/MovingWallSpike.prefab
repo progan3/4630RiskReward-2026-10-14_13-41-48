@@ -127,3 +127,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
   respawnPoint: {fileID: 0}
   hitCooldown: 0.5
+  hitSound: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+  hitVolume: 1

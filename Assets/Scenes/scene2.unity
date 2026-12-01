@@ -292,6 +292,10 @@ PrefabInstance:
       value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -361,6 +365,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SpikeOnPost (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 3377831036679370215, guid: ba75d8597b89acf4fa4b7dff1f2eda67, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 4701470027219311195, guid: ba75d8597b89acf4fa4b7dff1f2eda67, type: 3}
       propertyPath: m_LocalScale.y
       value: 4.391378
@@ -373,6 +381,10 @@ PrefabInstance:
       propertyPath: m_Center.z
       value: 0.02686051
       objectReference: {fileID: 0}
+    - target: {fileID: 6131867947322778834, guid: ba75d8597b89acf4fa4b7dff1f2eda67, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6131867947322778834, guid: ba75d8597b89acf4fa4b7dff1f2eda67, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -396,6 +408,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -403,6 +419,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -466,6 +486,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -473,6 +497,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (35)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -536,6 +564,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -543,6 +575,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (38)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -718,6 +754,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -725,6 +765,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -930,6 +974,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -937,6 +985,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -1000,6 +1052,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -1007,6 +1063,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (24)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -1070,6 +1130,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -1077,6 +1141,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (17)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -1195,6 +1263,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6119994589843522460, guid: a2e559982fad72d48bd0f4b7ccbe59d9, type: 3}
+      propertyPath: collectSound
+      value: 
+      objectReference: {fileID: 8300000, guid: b9a1ea1584caf48aead200cef7128c58, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1343,6 +1415,10 @@ PrefabInstance:
       value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -1370,6 +1446,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -1377,6 +1457,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -1504,6 +1588,10 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -1531,6 +1619,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -1538,6 +1630,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (32)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -1786,6 +1882,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -1793,6 +1893,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -1856,6 +1960,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -1863,6 +1971,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (23)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -1926,6 +2038,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -1933,6 +2049,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -2051,6 +2171,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6119994589843522460, guid: a2e559982fad72d48bd0f4b7ccbe59d9, type: 3}
+      propertyPath: collectSound
+      value: 
+      objectReference: {fileID: 8300000, guid: b9a1ea1584caf48aead200cef7128c58, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2070,6 +2194,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -2077,6 +2205,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (19)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -2431,6 +2563,10 @@ PrefabInstance:
       value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -2675,6 +2811,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -2682,6 +2822,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (16)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -3018,6 +3162,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -3025,6 +3173,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (31)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -3224,6 +3376,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8294482277538229422, guid: 7cc3d5e036eb58a4fb93ea108dd8329e, type: 3}
+      propertyPath: collectSound
+      value: 
+      objectReference: {fileID: 8300000, guid: b9a1ea1584caf48aead200cef7128c58, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3243,6 +3399,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -3250,6 +3410,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -3313,6 +3477,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -3320,6 +3488,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -3383,6 +3555,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -3390,6 +3566,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (26)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -3616,6 +3796,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8294482277538229422, guid: 7cc3d5e036eb58a4fb93ea108dd8329e, type: 3}
+      propertyPath: collectSound
+      value: 
+      objectReference: {fileID: 8300000, guid: b9a1ea1584caf48aead200cef7128c58, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4132,9 +4316,17 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 4116737030046183145, guid: 72d9c086c7339564590a45005f2bf411, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 4116737030046183145, guid: 72d9c086c7339564590a45005f2bf411, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
+    - target: {fileID: 4816921420985434076, guid: 72d9c086c7339564590a45005f2bf411, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6974441151180251941, guid: 72d9c086c7339564590a45005f2bf411, type: 3}
       propertyPath: m_LocalScale.z
       value: 3.732396
@@ -4309,6 +4501,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -4316,6 +4512,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (25)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -4379,6 +4579,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -4386,6 +4590,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (36)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -4449,6 +4657,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -4456,6 +4668,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (21)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -4519,6 +4735,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -4526,6 +4746,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (27)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -4706,6 +4930,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -4713,6 +4941,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (18)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -4913,6 +5145,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -4920,6 +5156,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (20)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -5038,6 +5278,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6119994589843522460, guid: a2e559982fad72d48bd0f4b7ccbe59d9, type: 3}
+      propertyPath: collectSound
+      value: 
+      objectReference: {fileID: 8300000, guid: b9a1ea1584caf48aead200cef7128c58, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5185,6 +5429,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -5192,6 +5440,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -5367,6 +5619,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -5374,6 +5630,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (22)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -5437,6 +5697,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -5444,6 +5708,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -5507,6 +5775,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -5514,6 +5786,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -5577,6 +5853,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -5584,6 +5864,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (40)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -5760,6 +6044,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -5767,6 +6055,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (37)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -5830,6 +6122,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -5837,6 +6133,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (34)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -6063,6 +6363,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -0.43
       objectReference: {fileID: 0}
+    - target: {fileID: 7392882344899891152, guid: 5c3771d68682b5049b3c951d6ea82133, type: 3}
+      propertyPath: collectSound
+      value: 
+      objectReference: {fileID: 8300000, guid: b9a1ea1584caf48aead200cef7128c58, type: 3}
     - target: {fileID: 8519324337794488182, guid: 5c3771d68682b5049b3c951d6ea82133, type: 3}
       propertyPath: m_Name
       value: GoldBars
@@ -6392,6 +6696,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -6399,6 +6707,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (30)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -6574,6 +6886,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -6581,6 +6897,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (33)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -6644,6 +6964,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -6651,6 +6975,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -6714,6 +7042,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -6721,6 +7053,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -6784,6 +7120,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -6791,6 +7131,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -6905,6 +7249,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8294482277538229422, guid: 7cc3d5e036eb58a4fb93ea108dd8329e, type: 3}
+      propertyPath: collectSound
+      value: 
+      objectReference: {fileID: 8300000, guid: b9a1ea1584caf48aead200cef7128c58, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6988,6 +7336,10 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -7061,6 +7413,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8294482277538229422, guid: 7cc3d5e036eb58a4fb93ea108dd8329e, type: 3}
+      propertyPath: collectSound
+      value: 
+      objectReference: {fileID: 8300000, guid: b9a1ea1584caf48aead200cef7128c58, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7080,6 +7436,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -7087,6 +7447,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -7150,6 +7514,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -7157,6 +7525,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (28)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -7354,23 +7726,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f38bda98361e1de48a4ca2bd86ea3c17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineRotationComposer
-  Composition:
-    ScreenPosition: {x: 0, y: 0}
-    DeadZone:
-      Enabled: 0
-      Size: {x: 0.2, y: 0.2}
-    HardLimits:
-      Enabled: 0
-      Size: {x: 0.8, y: 0.8}
-      Offset: {x: 0, y: 0}
-  CenterOnActivate: 1
-  TargetOffset: {x: 0, y: 0, z: 0}
-  Damping: {x: 0.5, y: 0.5}
-  Lookahead:
-    Enabled: 0
-    Time: 0
-    Smoothing: 0
-    IgnoreY: 0
 --- !u!114 &1815971795
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7383,13 +7738,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b617507da6d07e749b7efdb34e1173e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineFollow
-  TrackerSettings:
-    BindingMode: 4
-    PositionDamping: {x: 3, y: 2, z: 2}
-    AngularDampingMode: 0
-    RotationDamping: {x: 1, y: 1, z: 1}
-    QuaternionDamping: 1
-  FollowOffset: {x: 0, y: 5, z: -8}
 --- !u!114 &1815971796
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7402,37 +7750,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f9dfa5b682dcd46bda6128250e975f58, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineCamera
-  Priority:
-    Enabled: 0
-    m_Value: 0
-  OutputChannel: 1
-  StandbyUpdate: 2
-  m_StreamingVersion: 20241001
-  m_LegacyPriority: 0
-  Target:
-    TrackingTarget: {fileID: 1852964305}
-    LookAtTarget: {fileID: 0}
-    CustomLookAtTarget: 0
-  Lens:
-    FieldOfView: 60.000004
-    OrthographicSize: 5
-    NearClipPlane: 0.3
-    FarClipPlane: 1000
-    Dutch: 0
-    ModeOverride: 0
-    PhysicalProperties:
-      GateFit: 2
-      SensorSize: {x: 21.946, y: 16.002}
-      LensShift: {x: 0, y: 0}
-      FocusDistance: 10
-      Iso: 200
-      ShutterSpeed: 0.005
-      Aperture: 16
-      BladeCount: 5
-      Curvature: {x: 2, y: 11}
-      BarrelClipping: 0.25
-      Anamorphism: 0
-  BlendHint: 0
 --- !u!4 &1815971797
 Transform:
   m_ObjectHideFlags: 0
@@ -7457,6 +7774,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -7464,6 +7785,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (14)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -7602,6 +7927,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -7609,6 +7938,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (29)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -7724,6 +8057,10 @@ PrefabInstance:
       value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -7746,6 +8083,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -7753,6 +8094,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -7895,7 +8240,7 @@ Transform:
   m_GameObject: {fileID: 2024163081}
   serializedVersion: 2
   m_LocalRotation: {x: 0.2756825, y: -7.811654e-15, z: 2.2403524e-15, w: 0.96124876}
-  m_LocalPosition: {x: 7.2361, y: 6.498214, z: -25.48}
+  m_LocalPosition: {x: -3, y: 21.4, z: -37.3}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7957,26 +8302,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 72ece51f2901e7445ab60da3685d6b5f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineBrain
-  ShowDebugText: 0
-  ShowCameraFrustum: 1
-  IgnoreTimeScale: 0
-  WorldUpOverride: {fileID: 0}
-  ChannelMask: -1
-  UpdateMethod: 2
-  BlendUpdateMethod: 1
-  LensModeOverride:
-    Enabled: 0
-    DefaultMode: 2
-  DefaultBlend:
-    Style: 1
-    Time: 2
-    CustomCurve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-  CustomBlends: {fileID: 0}
 --- !u!1 &2074043573
 GameObject:
   m_ObjectHideFlags: 0
@@ -8187,6 +8512,10 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -8209,6 +8538,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 511957122}
     m_Modifications:
     - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 1942104472327570258, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -8216,6 +8549,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Hazard (39)
       objectReference: {fileID: 0}
+    - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6601472694980801331, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -8445,6 +8782,10 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -8530,6 +8871,10 @@ PrefabInstance:
       propertyPath: distance
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
       propertyPath: respawnPoint
       value: 
@@ -8617,6 +8962,10 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -8691,6 +9040,10 @@ PrefabInstance:
       value: 6.5
       objectReference: {fileID: 0}
     - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
+    - target: {fileID: 4798421928650456832, guid: de1d42e39144f2040a86b4f22a036f46, type: 3}
       propertyPath: respawnPoint
       value: 
       objectReference: {fileID: 760106947}
@@ -8755,6 +9108,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SpikeOnPost
       objectReference: {fileID: 0}
+    - target: {fileID: 3377831036679370215, guid: ba75d8597b89acf4fa4b7dff1f2eda67, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 4701470027219311195, guid: ba75d8597b89acf4fa4b7dff1f2eda67, type: 3}
       propertyPath: m_LocalScale.y
       value: 4.391378
@@ -8767,6 +9124,10 @@ PrefabInstance:
       propertyPath: m_Center.z
       value: 0.02686051
       objectReference: {fileID: 0}
+    - target: {fileID: 6131867947322778834, guid: ba75d8597b89acf4fa4b7dff1f2eda67, type: 3}
+      propertyPath: hitSound
+      value: 
+      objectReference: {fileID: 8300000, guid: f81d5a6aaddd44793a488f614597d275, type: 3}
     - target: {fileID: 6131867947322778834, guid: ba75d8597b89acf4fa4b7dff1f2eda67, type: 3}
       propertyPath: respawnPoint
       value: 

@@ -126,6 +126,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
   respawnPoint: {fileID: 0}
+  hitCooldown: 0.5
+  hitSound: {fileID: 8300000, guid: a1159c409ff7c4f26935c5dd2717677c, type: 3}
+  hitVolume: 1
 --- !u!1 &4389990494830977567
 GameObject:
   m_ObjectHideFlags: 0
@@ -285,3 +288,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hazard
   respawnPoint: {fileID: 0}
+  hitCooldown: 0.5
+  hitSound: {fileID: 8300000, guid: a1159c409ff7c4f26935c5dd2717677c, type: 3}
+  hitVolume: 1
