@@ -129,8 +129,13 @@ Material:
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
     m_Colors:
+<<<<<<< HEAD
     - _BaseColor: {r: 0.78039217, g: 0.28235298, b: 0.57826847, a: 1}
     - _Color: {r: 0.78039217, g: 0.28235295, b: 0.5782684, a: 1}
+=======
+    - _BaseColor: {r: 0.28202984, g: 0.7798742, b: 0.45778322, a: 1}
+    - _Color: {r: 0.28202984, g: 0.7798742, b: 0.45778322, a: 1}
+>>>>>>> origin/Prot2scene1
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
