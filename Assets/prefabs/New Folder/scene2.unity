@@ -95949,7 +95949,7 @@ PrefabInstance:
     - target: {fileID: 8178764193030846671, guid: 994b6889ee1c93d49be42f72c68bbbb0, type: 3}
       propertyPath: playerRb
       value: 
-      objectReference: {fileID: 1353912086}
+      objectReference: {fileID: 4492638020854940519}
     - target: {fileID: 8178764193030846671, guid: 994b6889ee1c93d49be42f72c68bbbb0, type: 3}
       propertyPath: livesText
       value: 
@@ -95973,7 +95973,7 @@ PrefabInstance:
     - target: {fileID: 8178764193030846671, guid: 994b6889ee1c93d49be42f72c68bbbb0, type: 3}
       propertyPath: 'scriptsToDisable.Array.data[0]'
       value: 
-      objectReference: {fileID: 1353912085}
+      objectReference: {fileID: 7010209520138396403}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -97437,7 +97437,7 @@ Mesh:
   m_CookingOptions: 30
   m_BakedConvexCollisionMesh: 
   m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1.1236
+  'm_MeshMetrics[0]': 1.1236017
   'm_MeshMetrics[1]': 1
   m_MeshOptimizationFlags: 1
   m_StreamData:
@@ -98284,22 +98284,6 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 825919039205801077, guid: a2e559982fad72d48bd0f4b7ccbe59d9, type: 3}
   m_PrefabInstance: {fileID: 1329087060}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1353912085 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7010209520342248186, guid: c5b7e3d2efe8f7e408e35341455a5e97, type: 3}
-  m_PrefabInstance: {fileID: 2112260105}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cd1c2ce906899fc48914e5d728fb213b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
---- !u!54 &1353912086 stripped
-Rigidbody:
-  m_CorrespondingSourceObject: {fileID: 4492638022115756910, guid: c5b7e3d2efe8f7e408e35341455a5e97, type: 3}
-  m_PrefabInstance: {fileID: 2112260105}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1362158839
 PrefabInstance:
@@ -139319,6 +139303,22 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 12ed0cfd89ae9c74ba41d2e63b6da98e, type: 3}
+--- !u!54 &4492638020854940519 stripped
+Rigidbody:
+  m_CorrespondingSourceObject: {fileID: 4492638022115756910, guid: c5b7e3d2efe8f7e408e35341455a5e97, type: 3}
+  m_PrefabInstance: {fileID: 2112260105}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7010209520138396403 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7010209520342248186, guid: c5b7e3d2efe8f7e408e35341455a5e97, type: 3}
+  m_PrefabInstance: {fileID: 2112260105}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd1c2ce906899fc48914e5d728fb213b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
