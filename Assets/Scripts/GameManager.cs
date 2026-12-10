@@ -1,4 +1,6 @@
+using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using TMPro;
 
 public class GameManager : MonoBehaviour
@@ -7,6 +9,12 @@ public class GameManager : MonoBehaviour
 
     public int targetScore = 10;
     public int startingLives = 3;
+
+    [Header("Level Progression")]
+    [Tooltip("Scene to load when the target score is reached. Leave empty to show YOU WIN instead (e.g. on the last level).")]
+    public string nextSceneName = "Level2";
+    [Tooltip("Seconds to show the 'Level Complete' message before loading the next level.")]
+    public float nextLevelDelay = 1.5f;
 
     public TMP_Text scoreText;
     public TMP_Text livesText;
@@ -65,8 +73,24 @@ public class GameManager : MonoBehaviour
     void WinGame()
     {
         isPlaying = false;
-        statusText.text = "YOU WIN!";
         StopPlayer();
+
+        if (string.IsNullOrEmpty(nextSceneName))
+        {
+            // Last level: no next scene, so the player has won the game.
+            statusText.text = "YOU WIN!";
+        }
+        else
+        {
+            statusText.text = "LEVEL COMPLETE!";
+            StartCoroutine(LoadNextLevel());
+        }
+    }
+
+    IEnumerator LoadNextLevel()
+    {
+        yield return new WaitForSecondsRealtime(nextLevelDelay);
+        SceneManager.LoadScene(nextSceneName);
     }
 
     void LoseGame()
