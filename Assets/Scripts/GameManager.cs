@@ -8,13 +8,14 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance { get; private set; }
 
     public int targetScore = 10;
-    public int startingLives = 3;
 
     [Header("Level Progression")]
-    [Tooltip("Scene to load when the target score is reached. Leave empty to show YOU WIN instead (e.g. on the last level).")]
+    [Tooltip("Scene to load after this level in a full playthrough. Leave empty on the last level.")]
     public string nextSceneName = "Level2";
     [Tooltip("Seconds to show the 'Level Complete' message before loading the next level.")]
     public float nextLevelDelay = 1.5f;
+    [Tooltip("Seconds to show YOU WIN / GAME OVER before returning to the main menu.")]
+    public float returnToMenuDelay = 2.5f;
 
     public TMP_Text scoreText;
     public TMP_Text livesText;
@@ -37,7 +38,8 @@ public class GameManager : MonoBehaviour
 
     void Start()
     {
-        currentLives = startingLives;
+        // Lives come from the menu / previous level, so they carry over.
+        currentLives = GameSession.Lives;
         UpdateUI();
         statusText.text = "";
     }
@@ -58,6 +60,7 @@ public class GameManager : MonoBehaviour
         if (!isPlaying) return;
 
         currentLives--;
+        GameSession.Lives = currentLives; // keep the carrier in sync
         UpdateUI();
 
         if (currentLives <= 0)
@@ -75,22 +78,19 @@ public class GameManager : MonoBehaviour
         isPlaying = false;
         StopPlayer();
 
-        if (string.IsNullOrEmpty(nextSceneName))
+        // Only continue to the next level during a full playthrough.
+        bool continueToNext = GameSession.CampaignMode && !string.IsNullOrEmpty(nextSceneName);
+
+        if (continueToNext)
         {
-            // Last level: no next scene, so the player has won the game.
-            statusText.text = "YOU WIN!";
+            statusText.text = "LEVEL COMPLETE!";
+            StartCoroutine(LoadSceneAfter(nextSceneName, nextLevelDelay));
         }
         else
         {
-            statusText.text = "LEVEL COMPLETE!";
-            StartCoroutine(LoadNextLevel());
+            statusText.text = "YOU WIN!";
+            StartCoroutine(LoadSceneAfter(GameSession.MenuScene, returnToMenuDelay));
         }
-    }
-
-    IEnumerator LoadNextLevel()
-    {
-        yield return new WaitForSecondsRealtime(nextLevelDelay);
-        SceneManager.LoadScene(nextSceneName);
     }
 
     void LoseGame()
@@ -98,6 +98,13 @@ public class GameManager : MonoBehaviour
         isPlaying = false;
         statusText.text = "GAME OVER";
         StopPlayer();
+        StartCoroutine(LoadSceneAfter(GameSession.MenuScene, returnToMenuDelay));
+    }
+
+    IEnumerator LoadSceneAfter(string sceneName, float delay)
+    {
+        yield return new WaitForSecondsRealtime(delay);
+        SceneManager.LoadScene(sceneName);
     }
 
     void StopPlayer()

@@ -8921,7 +8921,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerJump3D
   jumpForce: 5
   doubleJumpForce: 7
-  maxJumps: 2
+  maxJumps: 1
   groundCheck: {fileID: 1281506873}
   groundCheckRadius: 0.2
   groundLayer:
