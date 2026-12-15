@@ -13,6 +13,11 @@ public class MainMenu : MonoBehaviour
     private void Start()
     {
         Time.timeScale = 1f;
+
+        // Gameplay may have locked/hidden the cursor; menus need it free.
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+
         ShowMainPanel();
     }
 
