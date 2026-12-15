@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Collectible : MonoBehaviour
 {
-    [Range(1, 3)]
+    [Range(1, 4)]
     [SerializeField] private int points = 1;
 
     [Header("Sound")]
