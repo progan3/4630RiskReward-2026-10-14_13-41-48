@@ -18,7 +18,8 @@ public class GameManager : MonoBehaviour
     public float returnToMenuDelay = 2.5f;
 
     public TMP_Text scoreText;
-    public TMP_Text livesText;
+    public TMP_Text livesText;          // optional now; leave empty if you use hearts
+    public LivesDisplay livesDisplay;   // the hearts
     public TMP_Text statusText;
 
     private int currentScore = 0;
@@ -70,7 +71,8 @@ public class GameManager : MonoBehaviour
     void UpdateUI()
     {
         scoreText.text = "Score: " + currentScore + " / " + targetScore;
-        livesText.text = "Lives: " + currentLives;
+        if (livesText != null) livesText.text = "Lives: " + currentLives;
+        if (livesDisplay != null) livesDisplay.SetLives(currentLives);
     }
 
     void WinGame()
