@@ -1,6 +1,4 @@
-using System.Collections;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using TMPro;
 
 public class GameManager : MonoBehaviour
@@ -8,18 +6,10 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance { get; private set; }
 
     public int targetScore = 10;
-
-    [Header("Level Progression")]
-    [Tooltip("Scene to load after this level in a full playthrough. Leave empty on the last level.")]
-    public string nextSceneName = "Level2";
-    [Tooltip("Seconds to show the 'Level Complete' message before loading the next level.")]
-    public float nextLevelDelay = 1.5f;
-    [Tooltip("Seconds to show YOU WIN / GAME OVER before returning to the main menu.")]
-    public float returnToMenuDelay = 2.5f;
+    public int startingLives = 3;
 
     public TMP_Text scoreText;
-    public TMP_Text livesText;          // optional now; leave empty if you use hearts
-    public LivesDisplay livesDisplay;   // the hearts
+    public TMP_Text livesText;
     public TMP_Text statusText;
 
     private int currentScore = 0;
@@ -39,8 +29,7 @@ public class GameManager : MonoBehaviour
 
     void Start()
     {
-        // Lives come from the menu / previous level, so they carry over.
-        currentLives = GameSession.Lives;
+        currentLives = startingLives;
         UpdateUI();
         statusText.text = "";
     }
@@ -61,7 +50,6 @@ public class GameManager : MonoBehaviour
         if (!isPlaying) return;
 
         currentLives--;
-        GameSession.Lives = currentLives; // keep the carrier in sync
         UpdateUI();
 
         if (currentLives <= 0)
@@ -71,28 +59,14 @@ public class GameManager : MonoBehaviour
     void UpdateUI()
     {
         scoreText.text = "Score: " + currentScore + " / " + targetScore;
-        if (livesText != null) livesText.text = "Lives: " + currentLives;
-        if (livesDisplay != null) livesDisplay.SetLives(currentLives);
+        livesText.text = "Lives: " + currentLives;
     }
 
     void WinGame()
     {
         isPlaying = false;
+        statusText.text = "YOU WIN!";
         StopPlayer();
-
-        // Only continue to the next level during a full playthrough.
-        bool continueToNext = GameSession.CampaignMode && !string.IsNullOrEmpty(nextSceneName);
-
-        if (continueToNext)
-        {
-            statusText.text = "LEVEL COMPLETE!";
-            StartCoroutine(LoadSceneAfter(nextSceneName, nextLevelDelay));
-        }
-        else
-        {
-            statusText.text = "YOU WIN!";
-            StartCoroutine(LoadSceneAfter(GameSession.MenuScene, returnToMenuDelay));
-        }
     }
 
     void LoseGame()
@@ -100,13 +74,6 @@ public class GameManager : MonoBehaviour
         isPlaying = false;
         statusText.text = "GAME OVER";
         StopPlayer();
-        StartCoroutine(LoadSceneAfter(GameSession.MenuScene, returnToMenuDelay));
-    }
-
-    IEnumerator LoadSceneAfter(string sceneName, float delay)
-    {
-        yield return new WaitForSecondsRealtime(delay);
-        SceneManager.LoadScene(sceneName);
     }
 
     void StopPlayer()
